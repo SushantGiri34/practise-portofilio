@@ -54,5 +54,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Thanks for visiting my portfolio! Feel free to reach out if you'd like to collaborate or discuss digital design pro
+Thanks for visiting my portfolio! Feel free to reach out if you'd like to collaborate or discuss digital design
+
 
