@@ -40,3 +40,19 @@ Make sure you have a modern web browser installed (e.g., Chrome, Firefox, Edge).
 ├── style.css # Styling for the page
 └── README.md # This file
 
+
+## Author
+- **Name**: Sushant Giri
+- **Location**: Meerut, Uttar Pradesh, India
+- **Social Links**:
+    - [Instagram](https://www.instagram.com/im_happy_goswami?igsh=djcybTc2aXE0cjBj)
+    - [GitHub](https://github.com/SushantGiri34)
+    - [Facebook](https://www.instagram.com/im_happy_goswami?igsh=djcybTc2aXE0cjBj)
+
+## License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+Thanks for visiting my portfolio! Feel free to reach out if you'd like to collaborate or discuss digital design pro
+
