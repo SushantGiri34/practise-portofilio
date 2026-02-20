@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Helvetica, sans-serif;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    /* background-color: red; */
+}
+
+.nav{
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 30px 40px;
+    position: fixed;
+    width: 100%;
+}
+
+.nav h3{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 50px;
+    margin-left: 5px;
+box-shadow: 0 0 15px rgba(88, 85, 85, 0.829)
+}
+
+.nav h3:hover{
+    cursor: pointer;
+    background-color: rgb(92, 88, 88);;
+}
+
+.intro{
+    height: 50%;
+    width: 100%;
+    /* background-color: rebeccapurple; */
+    padding: 50px 60px;
+}
+
+.intro h1{
+    font-size: 120px;
+    line-height: 90px;
+    letter-spacing: -3px;
+}
+
+.place{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.place i{
+    cursor: pointer;
+}
+.place h4{
+    cursor: pointer;
+}
+
+.place h3, h4{
+    font-size: 27px;
+    font-weight: 600p;
+}
+
+#hero-img{
+    height: 87%;
+    width: 100%;
+    background-color: orange;
+    background-image: url("https://imgs.search.brave.com/ifbkrPL68T80fYWCkCt8lynVAG-QDwuip3oyPBWtuZg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNDAv/NzE5LzUyMy9zbWFs/bC9haS1nZW5lcmF0/ZWQteW91bmctd29t/YW4tYmVhdXRpZnVs/LXNtaWxpbmctbG9v/a2luZy1hdC1jYW1l/cmEtZWxlZ2FudC1m/YXNoaW9uLW1vZGVs/LWdlbmVyYXRlZC1i/eS1haS1mcmVlLXBo/b3RvLmpwZw");
+    background-size: cover;
+    /* background-position: center; */
+}
+#about{
+    height: 50%;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 40px;
+}
+
+#about h2{
+    /* background-color:pink; */
+    width: 60%;
+    font-size: 60px;
+    line-height: 80px;
+    padding: 10px;
+}
+
+.about-part2{
+    width: 35%;
+    /* background-color: blue; */
+    height: 100%;
+    border-left: 2px solid black;
+    padding: 0px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content:  space-between;
+}
+
+.icon a i:hover{
+    /* color: blue; */
+    transform: scale(2.6);
+    background-color: rgb(92, 88, 88);
+}
+.about-part2 h3{
+    font-size: 35px;
+    font-weight: 600;
+}
+
+
+
+.icon i{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    font-size: 25px;
+    border-radius: 50px;
+    margin-right: 10px;
+}
+
+#work{
+    border-top: 2px solid black;
+    display: flex;
+    padding:30px 40px; ;
+    border-bottom: 2px solid black;
+}
+.work1{
+    display: flex;
+    padding: 50px 40px;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    height: 380px ;
+    width: 40%;
+    /* background-color: red; */
+    /* border-top: 2px solid black; */
+    /* border-right: 2px solid black; */
+    font-size: 25px;
+    font-weight: 200;
+    /* background-color: orange; */
+    border-right: 2px solid black;
+}
+.work1 i{
+    font-size: 35px;
+}
+
+.work2{
+    /* background-color: red; */
+    height: 380px;
+    width: 60%;
+    /* padding: opx 30px; */
+}
+
+/* .head{
+    background-color: green;
+    height: 30px;
+
+} */
+
+.work2{
+    padding: 0px 60px;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0px;
+    /* border-left: 2px solid black; */
+}
+
+.head:nth-child(1){
+    border-bottom:2px solid black ;
+}
+
+.head .elem:nth-child(2){
+    border-left: 2px solid black;
+    padding-left: 50px;
+}
+
+.head .elem{
+    width: 50%;
+    height: 100%;
+}
+.elem h1{
+    font-size: 32px;
+    font-weight: 600;
+    padding-left: 5px;
+    margin-bottom: 10px;
+}
+
+.elem p{
+    color: rgb(43, 42, 42);
+}
+
+/* .elem2 h1{
+    font-size: 55px;
+    font-weight: 200;
+} */
+
+
+.project{
+    height: 100vh;
+    width: 100vw;
+    margin-top: 20px;
+    /* background-color: red; */
+    overflow: hidden;
+}
+
+.banner{
+    display: flex;
+    animation: scroll 30s linear infinite;
+    /* width: fit-content; */
+     width: max-content;
+}
+
+
+.banner span {
+    padding-right: 10px; /* Space between each "WORK" */
+}
+
+.banner:hover{
+    animation-play-state: paused;
+}
+
+@keyframes scroll {
+    0%{
+        transform: translate(0);
+    }
+    50%{
+        transform: translate(-50%);
+    }
+    100%{
+        transform: translate(-100%);
+    }
+}
